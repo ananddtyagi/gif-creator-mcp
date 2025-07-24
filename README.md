@@ -1,6 +1,9 @@
 # GIF Creator MCP
 
 An MCP (Model Context Protocol) server that converts video files to GIF animations.
+<a href="https://glama.ai/mcp/servers/@ananddtyagi/gif-creator-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@ananddtyagi/gif-creator-mcp/badge" alt="GIF Creator MCP server" />
+</a>
 ![gif-creator-demo](https://github.com/user-attachments/assets/0543d53f-8bc7-4a16-8a4b-e41ef13568c6)
 
 
