@@ -1,4 +1,5 @@
 # GIF Creator MCP
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/ananddtyagi/gif-creator-mcp)](https://archestra.ai/mcp-catalog/ananddtyagi__gif-creator-mcp)
 
 An MCP (Model Context Protocol) server that converts video files to GIF animations.
 ![gif-creator-demo](https://github.com/user-attachments/assets/0543d53f-8bc7-4a16-8a4b-e41ef13568c6)
