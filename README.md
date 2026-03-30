@@ -4,6 +4,10 @@ An MCP (Model Context Protocol) server that converts video files to GIF animatio
 ![gif-creator-demo](https://github.com/user-attachments/assets/0543d53f-8bc7-4a16-8a4b-e41ef13568c6)
 
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/ananddtyagi-gif-creator-mcp).
+
 ## Features
 
 - Convert any video file to GIF format
